@@ -1,0 +1,7 @@
+SYS_JWT_SECRET=change_me
+JWT_SECRET=change_me
+CORS_ALLOWED_ORIGINS=http://localhost:3000
+CDN_BASE_URL=https://cdn.domain.com
+JWT_ISSUER=khachquen-sys
+JWT_AUDIENCE=api-sys
+ACCESS_TOKEN_TTL_SECONDS=3600
